@@ -1,0 +1,6 @@
+numpy
+pandas
+qdrant-client
+streamlit
+plotly
+scikit-learn
